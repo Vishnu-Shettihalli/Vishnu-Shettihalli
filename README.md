@@ -37,13 +37,6 @@
 
 ---
 
-### 👯 Open to Collaborate On
-- Beginner to intermediate **AI / ML projects**  
-- **Data Analytics** projects & dashboards  
-- **Java** or **Web Development** mini projects  
-
----
-
 ### 💬 Ask Me About
 - AI / ML basics
 - Java fundamentals & OOP  
