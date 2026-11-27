@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Vishnu Shettihalli H
 
-🎓 **3rd Year Computer Science Engineering Student**  
+🎓 **Final Year Computer Science Engineering Student**  
 💻 Passionate about **Artificial Intelligence**, **Data Analytics**, and **Web Development**  
 🚀 Constantly learning, building, and improving my problem-solving skills
 
